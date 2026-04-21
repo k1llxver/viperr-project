@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>VIPERR | KAI ANGEL & 9MICE</title>
+    <style>
+        body {
+            background-color: #050505;
+            color: #ffffff;
+            font-family: 'Helvetica', Arial, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+            text-transform: uppercase;
+        }
+
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(to bottom, #000, #111);
+            border-bottom: 1px solid #222;
+        }
+
+        h1 {
+            font-size: 80px;
+            letter-spacing: 15px;
+            margin: 0;
+            text-shadow: 0 0 10px rgba(255,255,255,0.3);
+        }
+
+        nav {
+            position: sticky;
+            top: 0;
+            background: rgba(0,0,0,0.9);
+            padding: 20px;
+            text-align: center;
+            border-bottom: 1px solid #333;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: #666;
+            text-decoration: none;
+            margin: 0 25px;
+            font-weight: bold;
+            transition: 0.4s;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #fff;
+            text-shadow: 0 0 5px #fff;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 60px 20px;
+        }
+
+        section {
+            margin-bottom: 100px;
+        }
+
+        h2 {
+            border-left: 4px solid #fff;
+            padding-left: 15px;
+            margin-bottom: 40px;
+            font-size: 24px;
+        }
+
+        /* СТИЛИ ДЛЯ ИЗОБРАЖЕНИЙ */
+        .image-placeholder {
+            width: 100%;
+            background: #1a1a1a;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            overflow: hidden;
+            border: 1px solid #222;
+        }
+
+        .artist-photo {
+            aspect-ratio: 3/4; /* Вертикальное фото */
+        }
+
+        .release-cover {
+            aspect-ratio: 1/1; /* Квадратная обложка */
+        }
+
+        .image-placeholder img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: grayscale(100%);
+            transition: 0.5s;
+        }
+
+        .card:hover img, .release-card:hover img {
+            filter: grayscale(0%);
+            transform: scale(1.05);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        .card {
+            background: #111;
+            padding: 20px;
+            border: 1px solid #222;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            border-color: #555;
+        }
+
+        /* СЕТКА ДЛЯ РЕЛИЗОВ */
+        .releases-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .release-card {
+            background: #111;
+            padding: 10px;
+            border: 1px solid #222;
+            text-align: center;
+        }
+
+        .release-info {
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+            margin-top: 10px;
+            color: #888;
+        }
+
+        .social-links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .social-btn {
+            display: block;
+            text-align: center;
+            padding: 15px;
+            background: #fff;
+            color: #000;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .social-btn:hover {
+            background: #888;
+        }
+
+        footer {
+            text-align: center;
+            padding: 60px;
+            color: #333;
+            font-size: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>VIPERR</h1>
+    <p style="color: #444; letter-spacing: 5px;">ANARCHY & HIGH FASHION</p>
+</header>
+
+<nav>
+    <a href="#artists">АРТИСТЫ</a>
+    <a href="#releases">РЕЛИЗЫ</a>
+    <a href="#social">СОЦСЕТИ</a>
+</nav>
+
+<div class="container">
+
+    <section id="artists">
+        <h2>АРТИСТЫ</h2>
+        <div class="grid">
+            <div class="card">
+                <div class="image-placeholder artist-photo">
+                    <img src="photo/5.jpg" alt="Kai Angel">
+                </div>
+                <h3>KAI ANGEL</h3>
+                <p style="text-transform: none; color: #ccc; font-size: 14px;">
+                    Дима Ицков. Визионер и продюсер. Полностью переосмыслил свой звук после ухода от проекта zavet. 
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="image-placeholder artist-photo">
+                    <img src="photo/4.jpg" alt="9mice">
+                </div>
+                <h3>9MICE</h3>
+                <p style="text-transform: none; color: #ccc; font-size: 14px;">
+                    Сергей Дмитриев. Артист, принесший в объединение безумную энергетику и панк-рок подачу. 
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="releases">
+        <h2>КЛЮЧЕВЫЕ РЕЛИЗЫ</h2>
+        <div class="releases-grid">
+            
+            <div class="release-card">
+                <div class="image-placeholder release-cover">
+                    <img src="photo/1.jpg" alt="Heavy Metal">
+                </div>
+                <div class="release-info"><span>HEAVY METAL</span><span>2023</span></div>
+            </div>
+
+            <div class="release-card">
+                <div class="image-placeholder release-cover">
+                    <img src="photo/6.jpg" alt="Orpheus">
+                </div>
+                <div class="release-info"><span>ORPHEUS</span><span>2024</span></div>
+            </div>
+
+            <div class="release-card">
+                <div class="image-placeholder release-cover">
+                    <img src="photo/3.jpg" alt="God System">
+                </div>
+                <div class="release-info"><span>GOD SYSTEM</span><span>2024</span></div>
+            </div>
+
+            <div class="release-card">
+                <div class="image-placeholder release-cover">
+                    <img src="photo/2.jpg" alt="Heavy Metal 2">
+                </div>
+                <div class="release-info"><span>HEAVY METAL 2</span><span>2024</span></div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="social">
+        <h2>СОЦСЕТИ</h2>
+        <div class="social-links">
+            <a href="https://t.me/viperr49" target="_blank" class="social-btn">TELEGRAM VIPERR</a>
+            <a href="https://t.me/the9mice" target="_blank" class="social-btn">TELEGRAM 9MICE</a>
+            <a href="https://t.me/sektakai" target="_blank" class="social-btn">TELEGRAM KAI ANGEL</a>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>FAN MADE WEBSITE // 2026</p>
+</footer>
+
+</body>
+</html>
